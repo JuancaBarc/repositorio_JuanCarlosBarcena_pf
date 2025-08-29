@@ -10,7 +10,7 @@ public class ProjectoFinal {
     public static void main(String[] args) {
         //declarando variables
         String nombre;
-        double compra1, compra2, compra3, tc, promedio;
+        double compra1, compra2, compra3, tc, promedio, igv;
         Scanner lectura = new Scanner(System.in);
 
         //entrada de datos
@@ -29,11 +29,14 @@ public class ProjectoFinal {
         //proceso de datos
         tc = compra1 + compra2 + compra3;
         promedio = tc / 3;
+        igv = tc * 0.18;
         
         //salida de datos
         System.out.println("\n--- Resultados ---");
         System.out.println("Nombre de cliente: " + nombre);
         System.out.println("Total compra: " + tc);
         System.out.println("Promedio de compra: " + promedio);
+        System.out.println("Igv de la compra: " + igv);
+        
     }
 }
